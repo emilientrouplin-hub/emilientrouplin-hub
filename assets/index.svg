@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img" aria-label="IndeX, en construction : 98 variantes en fantôme" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>IndeX, en construction : 98 variantes en fantôme</title>
+<rect x="1" y="1" width="598" height="248" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="28" y="52" font-size="32" font-weight="800" fill="#e6edf3">IndeX</text>
+<rect x="132" y="28" width="164" height="30" rx="15" fill="#d29922" fill-opacity="0.18" stroke="#d29922"/><text x="214.0" y="49" text-anchor="middle" font-size="15" font-weight="700" fill="#d29922">EN CONSTRUCTION</text>
+<text x="28" y="88" font-size="17" fill="#e6edf3">Objectif : le Télex appliqué aux indices boursiers.</text>
+<text x="28" y="114" font-size="16" fill="#8b949e">État : variantes testées en fantôme depuis le 18/12 (remise à zéro).</text>
+<text x="105" y="175" text-anchor="middle" font-size="30" font-weight="800" fill="#e6edf3">98</text><text x="105" y="203" text-anchor="middle" font-size="15" fill="#8b949e">variantes en fantôme</text>
+<text x="300" y="175" text-anchor="middle" font-size="30" font-weight="800" fill="#e6edf3">16/98</text><text x="300" y="203" text-anchor="middle" font-size="15" fill="#8b949e">positives en R</text>
+<text x="495" y="175" text-anchor="middle" font-size="30" font-weight="800" fill="#e6edf3">+0,71 R</text><text x="495" y="203" text-anchor="middle" font-size="15" fill="#8b949e">meilleure variante</text>
+<text x="300.0" y="234" text-anchor="middle" font-size="15" fill="#8b949e">Trop tôt pour conclure : rien ne passe en réel avant l'avis du comité</text>
+</svg>

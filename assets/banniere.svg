@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Emilien Trouplin — robots de trading macro contrôlés par des agents IA" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Emilien Trouplin — robots de trading macro contrôlés par des agents IA</title>
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0d1117"/><stop offset="0.6" stop-color="#132036"/><stop offset="1" stop-color="#2a2108"/>
+ </linearGradient>
+ <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#f0b429"/><stop offset="1" stop-color="#ffd970"/></linearGradient>
+</defs>
+<rect width="900" height="260" rx="20" fill="url(#g)"/>
+<polyline points="560,200 610,185 650,195 700,150 740,160 790,110 830,120 870,70" fill="none" stroke="#f0b429" stroke-opacity="0.35" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="870" cy="70" r="8" fill="#f0b429" fill-opacity="0.6"/>
+<text x="50" y="112" font-size="58" font-weight="800" fill="url(#t)">Emilien Trouplin</text>
+<text x="52" y="160" font-size="25" fill="#e6edf3">Des robots de trading guidés par la macro,</text>
+<text x="52" y="194" font-size="25" fill="#e6edf3">contrôlés par une équipe d'agents IA.</text>
+<text x="52" y="232" font-size="17" fill="#8b949e">Tout est mesuré en R · tout passe d'abord par un fantôme</text>
+</svg>
